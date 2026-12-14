@@ -1,0 +1,11 @@
+[
+ {
+  "numero": "FAC-0001",
+  "emetteur_id": "c-1",
+  "emetteur_nom": "AdminBangui",
+  "montant": 8000,
+  "montant_formate": "8 000 FCFA",
+  "montant_en_lettres": "huit mille francs CFA",
+  "statut": "EMISE"
+ }
+]
